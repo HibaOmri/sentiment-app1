@@ -1,4 +1,4 @@
-# sentiment-app : dépôt du binôme
+# sentiment-app : 
 
 21-10-2026
 
@@ -40,9 +40,4 @@ sentiment-app/
 └── docs/cadrage/    # fiches de cadrage du TP1
 ```
 
-## Membres du binôme
 
-| Rôle | Nom | Identifiant GitHub | Travail de la semaine 1 |
-| --- | --- | --- | --- |
-| Membre A | [Nom 1] | [@login] | |
-| Membre B | [Nom 2] | [@login] | |
