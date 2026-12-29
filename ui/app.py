@@ -14,6 +14,7 @@ from ui import client
 
 st.set_page_config(page_title="Analyse de sentiment")
 st.title("Analyse de sentiment des avis")
+st.text("Saisissez un avis ou importez un fichier CSV pour l’analyser.")
 
 session = client.creer_session()
 etat = client.sante(session)

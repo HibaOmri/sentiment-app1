@@ -1,5 +1,6 @@
 # Environnement Python
 .venv/
+.venv313/
 __pycache__/
 *.pyc
 *.egg-info/
@@ -38,3 +39,10 @@ htmlcov/
 
 # TP5
 !data/avis_exemple.csv
+
+# Corpus et jeu d’évaluation du TP7
+!data/corpus/
+!data/corpus/*.md
+!data/eval/
+!data/eval/*.jsonl
+data/chroma/

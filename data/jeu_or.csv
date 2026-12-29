@@ -1,0 +1,27 @@
+text,attendu,difficulte,erreur_connue
+Livraison rapide et produit impeccable je recommande,POSITIVE,,
+Le service client est aimable et efficace,POSITIVE,,
+Très satisfait de cet achat le produit fonctionne parfaitement,POSITIVE,,
+Excellent produit conforme à la description,POSITIVE,,
+La commande est arrivée en avance et bien emballée,POSITIVE,,
+La qualité est excellente pour ce prix,POSITIVE,,
+Installation facile et résultat impeccable,POSITIVE,,
+Je suis ravi du service reçu,POSITIVE,,
+Le produit est solide et agréable à utiliser,POSITIVE,,
+Réponse rapide du support qui a résolu mon problème,POSITIVE,,Le modèle classe cet avis positif en négatif
+Produit cassé et service client injoignable,NEGATIVE,,
+Livraison en retard et colis abîmé,NEGATIVE,,Le modèle classe cet avis négatif en positif
+Très déçu la qualité est mauvaise,NEGATIVE,,Le modèle classe cet avis négatif en positif
+Le produit ne fonctionne plus après deux jours,NEGATIVE,,
+Service désagréable et remboursement refusé,NEGATIVE,,
+Article différent de la description je déconseille,NEGATIVE,,Le modèle classe cet avis négatif en positif
+Panne immédiate et aucune assistance,NEGATIVE,,
+Commande perdue et aucune réponse du support,NEGATIVE,,
+Emballage déchiré et produit inutilisable,NEGATIVE,,
+Prix élevé pour une qualité médiocre,NEGATIVE,,Le modèle classe cet avis négatif en positif
+Malgré le retard le produit fonctionne très bien,POSITIVE,avis nuancé,
+Je ne regrette pas cet achat je suis satisfait,POSITIVE,négation,
+Je pensais devoir retourner le produit mais il est excellent,POSITIVE,contraste,
+Malgré une livraison rapide le produit est inutilisable,NEGATIVE,contraste,Le modèle privilégie la livraison rapide
+Je ne recommande pas ce produit même à prix réduit,NEGATIVE,négation,Le modèle ne prend pas correctement en compte la négation
+Le produit est joli mais il est déjà en panne,NEGATIVE,avis nuancé,
